@@ -1,0 +1,7 @@
+Lag,F-statistic,p-value,Significant (5%),Significant (1%)
+1,8.615,0.0037,True,True
+2,17.809,0.0,True,True
+3,8.624,0.0,True,True
+4,13.633,0.0,True,True
+5,10.234,0.0,True,True
+6,8.687,0.0,True,True
